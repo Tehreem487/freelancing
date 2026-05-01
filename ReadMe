@@ -1,0 +1,101 @@
+# Freelancing Job Portal (Full Stack)
+
+## 📌 Description
+Freelancing Job Portal is a full-stack web application that connects freelancers with clients. Users can create accounts, log in securely, post jobs, browse opportunities, and manage their activities through a personalized dashboard.
+
+This project demonstrates complete frontend, backend, and database integration using modern web technologies.
+
+## 🚀 Features
+- 🔐 User Authentication (Sign Up / Login with JWT)
+- 🧑‍💼 User Dashboard (Manage profile & activities)
+- 📄 Post, Edit & Delete Jobs
+- 🔍 Browse & Search Jobs
+- 📥 Apply for Jobs
+- 🗂 Job Management System
+- 📱 Fully Responsive UI
+
+## 🛠 Technologies Used
+
+### Frontend:
+- HTML  
+- CSS  
+- JavaScript  
+
+### Backend:
+- Node.js  
+- Express.js  
+
+### Database:
+- MongoDB (Mongoose ODM)
+
+## 📂 Project Structure
+project-folder/
+│── frontend/
+│   │── index.html
+│   │── login.html
+│   │── signup.html
+│   │── dashboard.html
+│   │── jobs.html
+│   │── css/
+│   │── js/
+│
+│── backend/
+│   │── server.js
+│   │── routes/
+│   │── controllers/
+│   │── models/
+│   │── middleware/
+│   │── config/
+│
+│── .env
+│── package.json
+│── README.md
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository  
+2. Go to backend folder  
+3. Run:
+   npm install
+
+4. Create a `.env` file and add:
+   PORT=5000
+   MONGO_URI=your_mongodb_connection
+   JWT_SECRET=your_secret_key
+
+5. Run server:
+   npm run dev
+
+6. Open frontend in browser  
+
+## 🔗 API Endpoints
+
+### Auth Routes:
+- POST /api/auth/signup  
+- POST /api/auth/login  
+
+### Job Routes:
+- GET /api/jobs  
+- POST /api/jobs  
+- PUT /api/jobs/:id  
+- DELETE /api/jobs/:id  
+
+### User Routes:
+- GET /api/user/dashboard  
+
+## 🧠 Key Concepts Implemented
+- RESTful APIs  
+- JWT Authentication  
+- MVC Architecture  
+- CRUD Operations  
+- Middleware (Auth Protection)  
+- MongoDB Integration  
+
+## 🔮 Future Improvements
+- Real-time chat  
+- Payment integration  
+- Rating & review system  
+- Notifications  
+
+## 👩‍💻 Author
+Tehreem Khan
